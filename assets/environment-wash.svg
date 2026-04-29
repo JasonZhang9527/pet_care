@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
+  <title id="title">高端宠物洗护店洗护水疗区</title>
+  <desc id="desc">独立洗护台、恒温水疗浴缸、玻璃隔断和低噪音烘干设备组成的明亮洗护区域。</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ecf7f1"/>
+      <stop offset=".55" stop-color="#fff7e8"/>
+      <stop offset="1" stop-color="#d8ede7"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#f9fcfa"/>
+      <stop offset="1" stop-color="#cde6df"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#173d38" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#wall)"/>
+  <g stroke="#cfe1d9" stroke-width="3" opacity=".75">
+    <path d="M0 222h1536M0 355h1536M0 488h1536M0 621h1536"/>
+    <path d="M170 0v704M342 0v704M514 0v704M686 0v704M858 0v704M1030 0v704M1202 0v704M1374 0v704"/>
+  </g>
+  <rect y="704" width="1536" height="320" fill="#d7c0a2"/>
+  <g stroke="#f7ebd7" stroke-width="5" opacity=".55">
+    <path d="M0 782h1536M0 866h1536M0 950h1536"/>
+    <path d="M130 704l150 320M438 704l90 320M742 704l20 320M1048 704l-70 320M1335 704l-145 320"/>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M205 420h462c45 0 82 37 82 82v224c0 45-37 82-82 82H205z" fill="#f9fbf8"/>
+    <path d="M250 473h428c25 0 46 20 46 46v79c0 77-63 140-140 140H344c-77 0-140-63-140-140v-79c0-26 21-46 46-46z" fill="#a8dbd2"/>
+    <path d="M273 514h407" stroke="#ffffff" stroke-width="22" stroke-linecap="round" opacity=".72"/>
+    <path d="M320 583c66-45 162-42 223 0 33 23 68 29 104 17v52H297v-50c8-5 16-11 23-19z" fill="#daf8f2" opacity=".9"/>
+    <path d="M576 343h88v130h-88z" fill="#1d766d"/>
+    <path d="M620 343c0-67 54-121 121-121h63" fill="none" stroke="#1d766d" stroke-width="28" stroke-linecap="round"/>
+    <circle cx="828" cy="222" r="24" fill="#1d766d"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="895" y="315" width="347" height="472" rx="44" fill="#fffaf0"/>
+    <rect x="936" y="367" width="265" height="174" rx="20" fill="#c5e8df"/>
+    <path d="M970 581h195v27H970zm0 62h195v27H970zm0 62h138v27H970z" fill="#1d766d" opacity=".78"/>
+    <circle cx="1172" cy="703" r="28" fill="#e77963"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1167" y="575" width="190" height="245" rx="34" fill="#2a8177"/>
+    <path d="M1210 626h104v104h-104z" fill="#eaf8f4"/>
+    <path d="M1235 770h54" stroke="#f3c969" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <g opacity=".9">
+    <circle cx="391" cy="246" r="35" fill="#e77963"/>
+    <circle cx="459" cy="225" r="52" fill="#f3c969"/>
+    <circle cx="535" cy="259" r="32" fill="#1d766d"/>
+  </g>
+</svg>
